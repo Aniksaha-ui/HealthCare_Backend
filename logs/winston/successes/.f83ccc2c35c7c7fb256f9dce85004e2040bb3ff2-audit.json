@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "G:\\JavascriptBasic\\Next Level Development\\Node Js\\HealthCare-Server\\logs\\winston\\successes\\.f83ccc2c35c7c7fb256f9dce85004e2040bb3ff2-audit.json",
+    "files": [
+        {
+            "date": 1763140971205,
+            "name": "G:\\JavascriptBasic\\Next Level Development\\Node Js\\HealthCare-Server\\logs\\winston\\successes\\phu-2025-14-11-23-success.log",
+            "hash": "8a66237396c2cfd0b8377e2fb32f3a811f1421f818cfb34a4b38969df19a0aef"
+        }
+    ],
+    "hashType": "sha256"
+}
